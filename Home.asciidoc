@@ -1,5 +1,5 @@
 == This is dummy asciidoc document ==
-:stem: latexmath
+:stem:
 
 === Writing math formulas ===
 
